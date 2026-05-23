@@ -1,0 +1,13 @@
+
+## -- BLOCK:make-h --
+*~
+## -- BLOCK:make-h --
+## -- BLOCK:python --
+.IFILES
+*.egg-info
+dist/*
+build/*
+__pycache__
+venv
+venv.*
+## -- BLOCK:python --
